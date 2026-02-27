@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirt 1 Details</title>
+    <link rel="stylesheet" href="hooded.css">
+</head>
+<body>
+    <header>
+        <h1>Style Spectrum</h1>
+        <h2>Related Hooded Nautical JACKETS</h2>
+        <nav>
+            <a href="index.html">Back to Gallery</a>
+        </nav>
+    </header>
+    <main>
+        <section class="shirt-details">
+            <img src="hooded1.jpg" alt="Shirt 1">
+            <div class="details">
+                <h3>Hooded Jacket - Men</h3>
+                <p>Description: This shirt is made from high-quality fabric and is perfect for casual outings.</p>
+                <p>Price: Rs.49.99</p>
+                <p>Available Sizes: S, M, L, XL</p>
+                <button onclick="addToCart('Neon Sweatshirt - Men', 49.99, 'neon1.jpg')">Add to Cart</button>
+            </div>
+            <img src="hooded5.jpg" alt="Shirt 1">
+            <div class="details">
+                <h3>Nautical Jacket - Men</h3>
+                <p>Description: The neon green hue is perfect for standing out in a crowd, while the relaxed fit and 
+                    ribbed cuffs provide a cozy feel. 
+                </p>
+                <p>Price: Rs.59.99</p>
+                <p>Available Sizes: S, M, L, XL</p>
+                <button onclick="addToCart('Neon Sweatshirt - Women', 59.99, 'neon2.jpg')">Add to Cart</button>
+            </div>
+        </section>
+        <section class="shirt-details">
+            <img src="hooded3.jpg" alt="Shirt 1">
+            <div class="details">
+                <h3>Hooded Nautical Jacket</h3>
+                <p>Description: Pair it with jeans or joggers for an effortlessly cool look.
+                    Illuminate your style with our Neon Green Sweatshirt.  
+                </p>
+                <p>Price: Rs.99.99</p>
+                <p>Available Sizes: S, M, L, XL</p>
+                <button onclick="addToCart('Neon Sweatshirt', 99.99, 'neon5.jpg')">Add to Cart</button>
+            </div>
+
+
+            
+            <img src="hooded4.jpg" alt="Shirt 1">
+            <div class="details">
+                <h3>Hooded Jacket - Special</h3>
+                <p>Description: The neon green hue is perfect for standing out in a crowd, while the relaxed fit and 
+                    ribbed cuffs provide a cozy feel. 
+                </p>
+                <p>Price: Rs.119.99</p>
+                <p>Available Sizes: S, M, L, XL</p>
+                <button onclick="addToCart('Neon Sweatshirt - Special', 119.99, 'neon4.jpg')">Add to Cart</button>
+            </div>
+            
+        </section>
+        <div class="cart">  
+            <h2>Shopping Cart</h2>  
+            <ul id="cart-items"></ul>  
+            <p>Total: Rs.<span id="total-price">0.00</span></p>  
+        </div> 
+        <div>  
+            <h2>Shopping Cart</h2>  
+            <button onclick="viewCart()"><a href="cart.html"> Cart </a></button>  
+        </div>  
+    </main>
+    <script src="script.js"></script>
+</body>
+</html> 
